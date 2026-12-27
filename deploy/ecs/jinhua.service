@@ -1,0 +1,29 @@
+[Unit]
+Description=Jinhua strategy world
+After=network.target
+
+[Service]
+User=jinhua
+Group=jinhua
+WorkingDirectory=/opt/jinhua/current
+EnvironmentFile=/etc/jinhua/app.env
+ExecStart=/opt/jinhua/bin/node --max-old-space-size=190 packages/realm/server.ts
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=15
+NoNewPrivileges=true
+ProtectHome=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+StateDirectory=jinhua
+UMask=0077
+MemoryHigh=255M
+MemoryMax=330M
+CPUQuota=75%
+TasksMax=48
+
+[Install]
+WantedBy=multi-user.target

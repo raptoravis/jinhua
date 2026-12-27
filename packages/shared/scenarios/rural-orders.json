@@ -1,0 +1,11 @@
+{
+  "1": [
+    { "kind": "policy", "nation": 0, "patch": { "herding": "STALL", "cropping": "FORAGE", "seedTrade": "OPEN", "waterRule": "SHARE" } }
+  ],
+  "241": [
+    { "kind": "policy", "nation": 0, "patch": { "herding": "GRAZE", "cropping": "MILLET", "waterRule": "RELEASE" } }
+  ],
+  "481": [
+    { "kind": "policy", "nation": 0, "patch": { "herding": "AUTO", "cropping": "AUTO", "seedTrade": "AUTO", "waterRule": "AUTO" } }
+  ]
+}

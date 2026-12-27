@@ -1,0 +1,42 @@
+{
+  "1": [
+    {
+      "kind": "policy",
+      "nation": 0,
+      "patch": {
+        "landPolicy": "EQUAL_USE",
+        "taxBase": "HARVEST",
+        "taxRate": 0.12,
+        "laborRate": 0.06
+      }
+    }
+  ],
+  "61": [
+    {
+      "kind": "policy",
+      "nation": 0,
+      "patch": {
+        "taxRate": "AUTO",
+        "laborRate": "AUTO"
+      }
+    }
+  ],
+  "73": [
+    {
+      "kind": "practice",
+      "nation": 0,
+      "tile": 0,
+      "seasons": 2,
+      "clauses": [
+        {
+          "op": "REMIT_LEVY",
+          "share": 0.5
+        },
+        {
+          "op": "LIGHTEN_SERVICE",
+          "share": 0.5
+        }
+      ]
+    }
+  ]
+}

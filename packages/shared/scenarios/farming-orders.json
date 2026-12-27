@@ -1,0 +1,11 @@
+{
+  "1": [
+    { "kind": "policy", "nation": 0, "patch": { "cropping": "ROTATE", "breeding": "SELECT", "irrigation": "CANAL" } }
+  ],
+  "241": [
+    { "kind": "policy", "nation": 0, "patch": { "breeding": "CROSS", "irrigation": "POWER" } }
+  ],
+  "481": [
+    { "kind": "policy", "nation": 0, "patch": { "cropping": "AUTO", "breeding": "AUTO", "irrigation": "AUTO" } }
+  ]
+}

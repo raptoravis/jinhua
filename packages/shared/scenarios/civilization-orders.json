@@ -1,0 +1,11 @@
+{
+  "1": [
+    { "kind": "policy", "nation": 0, "patch": { "workshop": "TRAIN" } }
+  ],
+  "181": [
+    { "kind": "policy", "nation": 0, "patch": { "workshop": "CLOSED", "worship": "PRIVATE" } }
+  ],
+  "529": [
+    { "kind": "policy", "nation": 0, "patch": { "workshop": "AUTO", "worship": "AUTO" } }
+  ]
+}

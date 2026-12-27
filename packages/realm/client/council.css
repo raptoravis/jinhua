@@ -1,0 +1,290 @@
+#layers,
+#office {
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+#layers {
+  margin-bottom: 10px;
+}
+#layers > div,
+.recordnav,
+.bookActions,
+#workspace {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+#layers button,
+.recordnav button,
+.bookActions button,
+#workspace button,
+#inside [data-cmd='recover'] {
+  color: #624b35;
+  font-size: 13px;
+  padding: 5px 10px;
+  border: 1px solid #d8ccb2;
+  border-radius: 4px;
+}
+#layers .selected,
+.recordnav button:hover,
+.bookActions button:hover,
+#workspace button:hover {
+  color: #fff6df;
+  background: #233e38;
+  border-color: #233e38;
+}
+#blueprint {
+  display: grid;
+  gap: 12px;
+}
+#blueprint .lab-row:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+}
+#blueprint label {
+  font-size: 13px;
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  color: #67513b;
+}
+#blueprint input,
+#blueprint select {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #cfbea0;
+  border-radius: 5px;
+  background: #fffaf0;
+  color: #243f39;
+  font-size: 16px;
+  padding: 9px;
+}
+#pattern {
+  border-left: 3px solid #a1492d;
+  background: #e9e0cd;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  padding: 12px;
+}
+#blueprint p {
+  margin: 0;
+}
+.record summary {
+  cursor: pointer;
+  padding: 9px 0;
+  color: #8a442a;
+}
+#borders .wake {
+  fill: #ebc06c;
+  stroke: #543d24;
+  stroke-width: 1.5px;
+  pointer-events: none;
+}
+#workspace {
+  margin: -5px 0 14px;
+}
+#workspace button {
+  flex-grow: 1;
+}
+#office {
+  margin-top: 14px;
+}
+#office #signal:empty,
+#office #shipping:empty {
+  display: none;
+}
+#signal,
+#shipping {
+  flex: 1 0 100%;
+  font-size: 13px;
+}
+#signal {
+  color: var(--red);
+}
+#layers small {
+  font-size: 12px;
+}
+.marker-info {
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  transform: translateX(-50%);
+  padding: 2px 5px;
+  color: #fff3dc;
+  background: #172f2cf0;
+  border-radius: 2px;
+  font-size: 12px;
+  white-space: nowrap;
+  letter-spacing: 0;
+}
+.data-layer .affiliation {
+  display: none;
+}
+#inside .record {
+  border-bottom: 1px solid var(--edge);
+  padding: 14px 0;
+}
+#inside .record h3 {
+  margin: 0 0 8px;
+}
+.record table {
+  width: 100%;
+  text-align: right;
+  font-size: 13px;
+  line-height: 1.9;
+  margin: 10px 0;
+  font-variant-numeric: tabular-nums;
+}
+.record tr:first-child th {
+  background: #eee7d6;
+}
+.record table :is(th, td):first-child {
+  text-align: left;
+}
+#inside .pair {
+  font-size: 14px;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 7px 0;
+}
+#inside .pair span {
+  color: var(--faded);
+  flex: none;
+}
+#inside .pair strong {
+  font-weight: 500;
+  text-align: right;
+}
+.sample {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  line-height: 1.65;
+  padding: 9px 4px;
+  width: 100%;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.sample:hover {
+  color: var(--red);
+  background: var(--subtle);
+}
+#pastMap {
+  width: 100%;
+  background:
+    linear-gradient(#f6edd770, #f6edd770),
+    url('/atlas.png') center/cover;
+  border-radius: 5px;
+}
+#pastMap text {
+  text-anchor: middle;
+  dominant-baseline: middle;
+  stroke: #f9eece;
+  stroke-width: 5;
+  paint-order: stroke;
+  font-weight: bold;
+}
+#moment {
+  width: 100%;
+  accent-color: var(--red);
+}
+.bookActions {
+  margin: 10px 0;
+}
+#searchNews {
+  display: flex;
+  gap: 8px;
+  border: 1px solid var(--edge);
+  border-radius: 4px;
+  padding: 8px;
+}
+#searchNews input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+}
+#searchNews button {
+  color: var(--red);
+}
+.recovery {
+  display: block;
+  font: 16px monospace;
+  background: var(--subtle);
+  padding: 14px;
+  word-break: break-all;
+  user-select: all;
+}
+@media (max-width: 600px) {
+  #layers,
+  #office {
+    padding: 9px 10px;
+  }
+  #layers > div,
+  .recordnav {
+    width: 100%;
+    justify-content: space-between;
+  }
+  #layers button,
+  .recordnav button {
+    padding: 4px 6px;
+    font-size: 12px;
+  }
+  .marker-info {
+    font-size: 10px;
+  }
+  .data-layer .tag {
+    font-size: 12px;
+  }
+  #inside .pair {
+    font-size: 12px;
+    gap: 5px;
+  }
+  #inside .pair span {
+    max-width: 45%;
+  }
+  .bookActions button {
+    font-size: 12px;
+    padding: 4px 6px;
+  }
+}
+#counsel:not(:empty) {
+  flex: 1 0 100%;
+  border-top: 1px solid var(--edge);
+  padding-top: 10px;
+  font-size: 14px;
+}
+#counsel:empty {
+  display: none;
+}
+#counsel .suggest {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 10px;
+}
+#counsel p {
+  grid-column: 1/3;
+  font-size: 13px;
+}
+#counsel button {
+  grid-row: 1;
+  grid-column: 2;
+  text-align: right;
+}
+@media (max-width: 520px) {
+  #counsel .suggest {
+    display: block;
+  }
+}

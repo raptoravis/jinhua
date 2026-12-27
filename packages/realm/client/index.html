@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#172d2a" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='6' fill='%23a53421'/%3E%3Cpath d='M6 29 17 9 26 29M21 19 26 14 35 29M5 33H35' stroke='%23f4e5b9' stroke-width='3' fill='none'/%3E%3C/svg%3E"
+    />
+    <title>进化 · 文明自走棋</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/council.css" />
+    <script defer src="/play.js"></script>
+    <script defer src="/council.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <div class="brand">
+          <svg viewBox="0 0 52 52" aria-hidden="true">
+            <path fill="#ae422d" d="M2 3 49 1 50 48 3 50Z" />
+            <path
+              d="M7 34 21 10 34 34M26 20 32 14 45 35M8 40q7-4 14-1t20-1M13 32l7-11 5 9"
+              stroke="#fae5ae"
+              stroke-width="2.7"
+              fill="none"
+            />
+            <circle cx="11" cy="13" r="3" fill="#fae5ae" /></svg
+          ><strong>进化</strong><span>文明自走棋</span>
+        </div>
+        <div id="clock">连接世界中</div>
+        <nav>
+          <button id="profile">账号</button>
+          <button id="invite" hidden>邀请友人</button><button id="help">玩法</button
+          ><button id="home" hidden>新世界</button>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="theater">
+        <div id="return" aria-live="polite"></div>
+        <div class="paper" id="layers" hidden></div>
+        <div class="atlas-bar" id="atlasBar" hidden>
+          <b id="sizeName"></b>
+          <div>
+            <button id="locate">都城</button><button id="minus">−</button><button id="plus">＋</button>
+          </div>
+        </div>
+        <div id="viewport">
+          <div id="map" aria-label="大陆舆图">
+            <div class="atlas-title" id="era">天下舆图</div>
+            <svg id="borders" preserveAspectRatio="none" viewBox="0 0 1000 560" aria-hidden="true"></svg>
+            <div id="markers"></div>
+            <svg class="compass" viewBox="0 0 84 92" aria-hidden="true">
+              <g fill="none" stroke="currentColor">
+                <circle cx="42" cy="49" r="25" />
+                <circle cx="42" cy="49" r="29" />
+                <path d="m20 27 44 44M20 71l44-44" />
+                <path fill="#f7e6ba" d="m42 14 6 29 30 6-30 6-6 29-6-29-30-6 30-6Z" />
+              </g>
+              <path fill="currentColor" d="M42 14v35l6-6ZM42 49h36l-30 6ZM42 49v35l-6-29ZM42 49H6l30-6Z" />
+              <text x="42" y="12" text-anchor="middle" font-size="13" fill="currentColor">北</text>
+            </svg>
+            <div id="legend"></div>
+          </div>
+        </div>
+        <section id="resources" hidden></section>
+        <section id="office" class="paper" hidden></section>
+        <div id="ministry" class="paper" hidden></div>
+      </section>
+      <aside class="paper" id="desk">
+        <div id="lobby" hidden>
+          <div class="caption">
+            <div class="eyebrow" id="lobbyLabel"></div>
+            <button id="browse" class="link">加入公开世界</button>
+          </div>
+          <h1>选择你的国家</h1>
+          <p class="intro">用一句话定下国策。即使离线，你的子民仍会耕作、通商、征战。</p>
+          <div id="sizes" class="picks">
+            <button data-size="12" class="chosen">四国 · 12</button><button data-size="64">八国 · 64</button>
+            <button data-size="96">八国 · 96</button><button data-size="120">八国 · 120</button>
+          </div>
+          <div id="nations"></div>
+          <div id="tempo">
+            <h3>世界流速</h3>
+            <div class="speeds">
+              <button data-speed="fast" class="active"><b>演武服</b><small>2 分钟一代</small></button>
+              <button data-speed="standard"><b>标准服</b><small>4 小时一代</small></button>
+            </div>
+          </div>
+          <label class="checkline" id="listedRow"
+            ><input type="checkbox" id="listed" /> 在大厅公开招募其他玩家</label
+          >
+          <button id="join" class="primary">进入世界</button>
+          <p class="foot" id="joinHint">首代免战 · 每代五季 · 最多四位玩家</p>
+          <button id="waiting" hidden class="link">申请候补</button>
+          <div id="resume"></div>
+        </div>
+        <section id="cabinet" hidden>
+          <div id="seal"></div>
+          <div id="write">
+            <form id="compose">
+              <div class="caption">
+                <h2>拟定国策</h2>
+                <button id="guide" type="button" class="link">可用条款</button>
+              </div>
+              <textarea
+                id="order"
+                aria-label="国策"
+                maxlength="480"
+                rows="4"
+                placeholder="例如，开放种粮贸易，军队固守本土。遇袭时加强动员。"
+              ></textarea>
+              <div class="picks" id="ideas"></div>
+              <div id="workspace" hidden></div>
+              <div class="quick">
+                <button type="button" id="legislation">立新法</button
+                ><button type="button" id="relations">外交与市价</button
+                ><button type="button" id="culture">文明志</button>
+              </div>
+              <label id="modelOption"
+                ><input type="checkbox" id="model" />
+                <span id="modelTitle">允许模型解释未识别的语句</span></label
+              >
+              <div id="personal" hidden>
+                <small
+                  >可选 ·
+                  仅本次。密钥经游戏服务器发送到你的阿里云百炼北京业务空间，不会写入游戏数据库。未识别原话交给
+                  Qwen Plus，可能产生模型费用。</small
+                >
+                <input
+                  autocomplete="off"
+                  id="modelWorkspace"
+                  aria-label="业务空间"
+                  placeholder="北京地区业务空间 ID"
+                />
+                <input
+                  autocomplete="off"
+                  id="modelKey"
+                  type="password"
+                  aria-label="本次密钥"
+                  placeholder="本次 API Key"
+                />
+              </div>
+              <button class="primary" id="review" type="submit">审议国策</button>
+            </form>
+            <section id="bill" hidden></section>
+            <p id="error" role="alert"></p>
+          </div>
+          <section id="active"></section>
+        </section>
+      </aside>
+      <section id="chronicle" class="paper"></section>
+    </main>
+    <dialog id="dialog">
+      <div id="inside"></div>
+      <button class="close" title="关闭" aria-label="关闭" id="close">×</button>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "name": "jinhua",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "ha:status": "node packages/ha/maintain.ts status",
+    "ha:backup": "node packages/ha/maintain.ts backup",
+    "ha:control": "node packages/ha/control.ts",
+    "ha:peer": "node packages/ha/peer.ts",
+    "ha:drill": "node packages/ha/drill.ts",
+    "play": "node packages/realm/server.ts",
+    "m0": "node packages/shared/scenarios/cli.ts",
+    "test": "node --test packages/shared/test/*.test.ts packages/realm/test/*.test.ts",
+    "check": "tsc --noEmit",
+    "format": "prettier --write \"packages/ha/**/*.ts\" \"packages/shared/**/*.ts\" \"packages/realm/**/*.{ts,js,css,html}\""
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.18.2",
+    "prettier": "3.6.2",
+    "typescript": "~5.9.3"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#10191a" />
+    <title>进化 · 渡河</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23983e2c'/%3E%3Cpath d='M4 18 14 6l6 8 4-4 5 8M5 23h22' fill='none' stroke='%23ffe6af' stroke-width='2'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="game">
+      <header>
+        <div class="wordmark">
+          <svg viewBox="0 0 44 44" aria-hidden="true">
+            <path fill="#983e2c" d="M2 3L41 1 43 41 1 43Z" />
+            <path
+              d="M8 23 20 9l6 9 4-4 6 9M8 28Q14 31 22 28T36 28M12 34Q18 37 24 34T33 34"
+              stroke="#ffe6af"
+              stroke-width="2"
+              fill="none"
+            /></svg
+          ><span>进化</span><b>渡河</b>
+        </div>
+        <div id="track" aria-label="传承进度"></div>
+        <nav>
+          <button data-act="history" title="族谱" id="book"></button
+          ><button data-act="help" title="玩法" id="how"></button
+          ><button data-act="reset" title="重新开始" aria-label="重新开始" id="reset"></button>
+        </nav>
+      </header>
+      <div id="content" aria-live="polite"></div>
+      <footer><button data-act="back" id="back"></button><button data-act="save" id="save"></button></footer>
+    </main>
+    <dialog id="modal" aria-labelledby="modal-title"></dialog>
+    <script src="story.js"></script>
+    <script src="play.js"></script>
+  </body>
+</html>

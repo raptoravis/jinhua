@@ -1,0 +1,32 @@
+{
+  "1": [
+    {
+      "kind": "policy",
+      "nation": 0,
+      "patch": {
+        "taxRate": 0.32,
+        "laborRate": 0.2
+      }
+    }
+  ],
+  "73": [
+    {
+      "kind": "policy",
+      "nation": 0,
+      "patch": {
+        "taxRate": "AUTO",
+        "laborRate": "AUTO",
+        "response": "CONCILIATE"
+      }
+    }
+  ],
+  "181": [
+    {
+      "kind": "policy",
+      "nation": 0,
+      "patch": {
+        "response": "AUTO"
+      }
+    }
+  ]
+}

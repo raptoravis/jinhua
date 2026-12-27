@@ -1,0 +1,46 @@
+{
+  "1": [
+    {
+      "kind": "policy",
+      "nation": 0,
+      "patch": {
+        "descent": "MATRILINEAL",
+        "inheritance": "LEGITIMATE_ELDEST_SON"
+      }
+    }
+  ],
+  "7": [
+    {
+      "kind": "practice",
+      "nation": 0,
+      "tile": 0,
+      "clauses": [
+        {
+          "op": "RESERVE_GRAIN",
+          "share": 0.2
+        },
+        {
+          "op": "RELEASE_GRAIN",
+          "signal": "FREE_STOCK_BELOW",
+          "ratio": 0.3,
+          "share": 1
+        },
+        {
+          "op": "CAP_EXPEDITION",
+          "signal": "FREE_STOCK_BELOW",
+          "ratio": 0.3,
+          "maxShare": 0
+        }
+      ]
+    }
+  ],
+  "120": [
+    {
+      "kind": "policy",
+      "nation": 0,
+      "patch": {
+        "inheritance": "AUTO"
+      }
+    }
+  ]
+}
